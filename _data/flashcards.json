@@ -1,0 +1,1352 @@
+[
+  {
+    "id": 1,
+    "bali": "Om Swastyastu",
+    "indonesian": "Salam sejahtera",
+    "english": "Greetings / May peace be with you",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": "Universal Balinese Hindu greeting"
+  },
+  {
+    "id": 2,
+    "bali": "Rahajeng semeng",
+    "indonesian": "Selamat pagi",
+    "english": "Good morning",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 3,
+    "bali": "Rahajeng siang",
+    "indonesian": "Selamat siang",
+    "english": "Good afternoon",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 4,
+    "bali": "Rahajeng wengi",
+    "indonesian": "Selamat malam",
+    "english": "Good evening",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 5,
+    "bali": "Suksma",
+    "indonesian": "Terima kasih",
+    "english": "Thank you",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": "Alus (polite)"
+  },
+  {
+    "id": 6,
+    "bali": "Matur suksma",
+    "indonesian": "Terima kasih banyak",
+    "english": "Thank you very much",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": "Very polite form"
+  },
+  {
+    "id": 7,
+    "bali": "Ampura",
+    "indonesian": "Maaf / Permisi",
+    "english": "Sorry / Excuse me",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": "Alus (polite)"
+  },
+  {
+    "id": 8,
+    "bali": "Swastyastu / Om Suastiastu",
+    "indonesian": "Halo",
+    "english": "Hello",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": "Common shortened greeting"
+  },
+  {
+    "id": 9,
+    "bali": "Sapunapi gatra?",
+    "indonesian": "Apa kabar?",
+    "english": "How are you?",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": "Alus (polite)"
+  },
+  {
+    "id": 10,
+    "bali": "Becik-becik",
+    "indonesian": "Baik-baik",
+    "english": "Fine / Well",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": "Response to 'How are you?'"
+  },
+  {
+    "id": 11,
+    "bali": "Inggih",
+    "indonesian": "Ya",
+    "english": "Yes",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": "Alus (polite)"
+  },
+  {
+    "id": 12,
+    "bali": "Nenten",
+    "indonesian": "Tidak",
+    "english": "No",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": "Alus (polite). Kasar: Sing/Tusing"
+  },
+  {
+    "id": 13,
+    "bali": "Tiang / Titiang",
+    "indonesian": "Saya",
+    "english": "I / Me",
+    "category": "pronouns",
+    "frequency": 1,
+    "notes": "Alus (polite). Kasar: Icang/Cang"
+  },
+  {
+    "id": 14,
+    "bali": "Ragane / Iratu",
+    "indonesian": "Anda / Kamu",
+    "english": "You",
+    "category": "pronouns",
+    "frequency": 1,
+    "notes": "Alus (polite). Kasar: Ci/Cai"
+  },
+  {
+    "id": 15,
+    "bali": "Ipun / Dane",
+    "indonesian": "Dia",
+    "english": "He / She",
+    "category": "pronouns",
+    "frequency": 1,
+    "notes": "Alus (polite). Kasar: Ia"
+  },
+  {
+    "id": 16,
+    "bali": "Iraga",
+    "indonesian": "Kita",
+    "english": "We / Us",
+    "category": "pronouns",
+    "frequency": 2,
+    "notes": "Alus (polite)"
+  },
+  {
+    "id": 17,
+    "bali": "Puniki",
+    "indonesian": "Ini",
+    "english": "This",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": "Alus. Kasar: Ene/Niki"
+  },
+  {
+    "id": 18,
+    "bali": "Punika",
+    "indonesian": "Itu",
+    "english": "That",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": "Alus. Kasar: Ento/Nika"
+  },
+  {
+    "id": 19,
+    "bali": "Napi",
+    "indonesian": "Apa",
+    "english": "What",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": "Alus. Kasar: Apa"
+  },
+  {
+    "id": 20,
+    "bali": "Sira",
+    "indonesian": "Siapa",
+    "english": "Who",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": "Alus. Kasar: Nyen"
+  },
+  {
+    "id": 21,
+    "bali": "Ring dija",
+    "indonesian": "Di mana",
+    "english": "Where",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": "Alus. Kasar: Dija"
+  },
+  {
+    "id": 22,
+    "bali": "Pidan",
+    "indonesian": "Kapan",
+    "english": "When",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 23,
+    "bali": "Sapunapi / Kenken",
+    "indonesian": "Bagaimana",
+    "english": "How",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": "Sapunapi (alus) / Kenken (kasar)"
+  },
+  {
+    "id": 24,
+    "bali": "Nguda / Napi awinan",
+    "indonesian": "Mengapa / Kenapa",
+    "english": "Why",
+    "category": "essentials",
+    "frequency": 2,
+    "notes": "Nguda (kasar) / Napi awinan (alus)"
+  },
+  {
+    "id": 25,
+    "bali": "Sira pesengan ragane?",
+    "indonesian": "Siapa nama Anda?",
+    "english": "What is your name?",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": "Alus (polite)"
+  },
+  {
+    "id": 26,
+    "bali": "Pesengan tiang ...",
+    "indonesian": "Nama saya ...",
+    "english": "My name is ...",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": "Alus (polite)"
+  },
+  {
+    "id": 27,
+    "bali": "Tiang saking ...",
+    "indonesian": "Saya dari ...",
+    "english": "I am from ...",
+    "category": "greetings",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 28,
+    "bali": "Besik / Siki",
+    "indonesian": "Satu",
+    "english": "One (1)",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": "Siki (alus)"
+  },
+  {
+    "id": 29,
+    "bali": "Dua / Kalih",
+    "indonesian": "Dua",
+    "english": "Two (2)",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": "Kalih (alus)"
+  },
+  {
+    "id": 30,
+    "bali": "Telu / Tiga",
+    "indonesian": "Tiga",
+    "english": "Three (3)",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": "Tiga (alus)"
+  },
+  {
+    "id": 31,
+    "bali": "Empat / Pat",
+    "indonesian": "Empat",
+    "english": "Four (4)",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 32,
+    "bali": "Lima / Gangsal",
+    "indonesian": "Lima",
+    "english": "Five (5)",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": "Gangsal (alus)"
+  },
+  {
+    "id": 33,
+    "bali": "Nenem / Nem",
+    "indonesian": "Enam",
+    "english": "Six (6)",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 34,
+    "bali": "Pitu",
+    "indonesian": "Tujuh",
+    "english": "Seven (7)",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 35,
+    "bali": "Kutus",
+    "indonesian": "Delapan",
+    "english": "Eight (8)",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 36,
+    "bali": "Sia",
+    "indonesian": "Sembilan",
+    "english": "Nine (9)",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 37,
+    "bali": "Dasa",
+    "indonesian": "Sepuluh",
+    "english": "Ten (10)",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 38,
+    "bali": "Aji kuda?",
+    "indonesian": "Berapa harganya?",
+    "english": "How much does it cost?",
+    "category": "numbers",
+    "frequency": 1,
+    "notes": "Very useful for markets"
+  },
+  {
+    "id": 39,
+    "bali": "Bapa / Aji",
+    "indonesian": "Ayah / Bapak",
+    "english": "Father",
+    "category": "family",
+    "frequency": 1,
+    "notes": "Aji (alus)"
+  },
+  {
+    "id": 40,
+    "bali": "Meme / Biang",
+    "indonesian": "Ibu",
+    "english": "Mother",
+    "category": "family",
+    "frequency": 1,
+    "notes": "Biang (alus)"
+  },
+  {
+    "id": 41,
+    "bali": "Beli",
+    "indonesian": "Kakak laki-laki",
+    "english": "Older brother",
+    "category": "family",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 42,
+    "bali": "Mbok / Embok",
+    "indonesian": "Kakak perempuan",
+    "english": "Older sister",
+    "category": "family",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 43,
+    "bali": "Adi",
+    "indonesian": "Adik",
+    "english": "Younger sibling",
+    "category": "family",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 44,
+    "bali": "Pekak / Kaki",
+    "indonesian": "Kakek",
+    "english": "Grandfather",
+    "category": "family",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 45,
+    "bali": "Dadong",
+    "indonesian": "Nenek",
+    "english": "Grandmother",
+    "category": "family",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 46,
+    "bali": "Kurenan / Rabi",
+    "indonesian": "Suami / Istri",
+    "english": "Spouse / Husband / Wife",
+    "category": "family",
+    "frequency": 2,
+    "notes": "Rabi (alus)"
+  },
+  {
+    "id": 47,
+    "bali": "Pianak / Oka",
+    "indonesian": "Anak",
+    "english": "Child",
+    "category": "family",
+    "frequency": 1,
+    "notes": "Oka (alus)"
+  },
+  {
+    "id": 48,
+    "bali": "Nyama",
+    "indonesian": "Saudara / Kerabat",
+    "english": "Sibling / Relative",
+    "category": "family",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 49,
+    "bali": "Naar / Ngajeng",
+    "indonesian": "Makan",
+    "english": "To eat",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Naar (kasar) / Ngajeng (alus)"
+  },
+  {
+    "id": 50,
+    "bali": "Nginem / Nginum",
+    "indonesian": "Minum",
+    "english": "To drink",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Nginum (alus)"
+  },
+  {
+    "id": 51,
+    "bali": "Majalan / Mamargi",
+    "indonesian": "Berjalan",
+    "english": "To walk",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Mamargi (alus)"
+  },
+  {
+    "id": 52,
+    "bali": "Mebalih / Ngantenang",
+    "indonesian": "Melihat / Menonton",
+    "english": "To see / To watch",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Ngantenang (alus)"
+  },
+  {
+    "id": 53,
+    "bali": "Ningeh / Mireng",
+    "indonesian": "Mendengar",
+    "english": "To hear / To listen",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Mireng (alus)"
+  },
+  {
+    "id": 54,
+    "bali": "Ngomong / Mabaos",
+    "indonesian": "Berbicara",
+    "english": "To speak / To talk",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Mabaos (alus)"
+  },
+  {
+    "id": 55,
+    "bali": "Magae / Makarya",
+    "indonesian": "Bekerja",
+    "english": "To work",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Makarya (alus)"
+  },
+  {
+    "id": 56,
+    "bali": "Melajah / Malajah",
+    "indonesian": "Belajar",
+    "english": "To study / To learn",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 57,
+    "bali": "Pules / Sirep / Merem",
+    "indonesian": "Tidur",
+    "english": "To sleep",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Sirep (alus)"
+  },
+  {
+    "id": 58,
+    "bali": "Teka / Rauh",
+    "indonesian": "Datang",
+    "english": "To come / To arrive",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Rauh (alus)"
+  },
+  {
+    "id": 59,
+    "bali": "Mulih / Budal",
+    "indonesian": "Pulang",
+    "english": "To go home",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Budal (alus)"
+  },
+  {
+    "id": 60,
+    "bali": "Meli / Numbas",
+    "indonesian": "Membeli",
+    "english": "To buy",
+    "category": "verbs",
+    "frequency": 1,
+    "notes": "Numbas (alus)"
+  },
+  {
+    "id": 61,
+    "bali": "Ngae / Ngardi",
+    "indonesian": "Membuat",
+    "english": "To make / To create",
+    "category": "verbs",
+    "frequency": 2,
+    "notes": "Ngardi (alus)"
+  },
+  {
+    "id": 62,
+    "bali": "Ngidih / Nunas",
+    "indonesian": "Meminta",
+    "english": "To ask / To request",
+    "category": "verbs",
+    "frequency": 2,
+    "notes": "Nunas (alus)"
+  },
+  {
+    "id": 63,
+    "bali": "Maan / Polih",
+    "indonesian": "Mendapat",
+    "english": "To get / To receive",
+    "category": "verbs",
+    "frequency": 2,
+    "notes": "Polih (alus)"
+  },
+  {
+    "id": 64,
+    "bali": "Nasi",
+    "indonesian": "Nasi",
+    "english": "Rice (cooked)",
+    "category": "food",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 65,
+    "bali": "Be / Ulam",
+    "indonesian": "Ikan / Daging",
+    "english": "Fish / Meat",
+    "category": "food",
+    "frequency": 1,
+    "notes": "Ulam (alus)"
+  },
+  {
+    "id": 66,
+    "bali": "Jukut",
+    "indonesian": "Sayur",
+    "english": "Vegetable",
+    "category": "food",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 67,
+    "bali": "Yeh / Toya",
+    "indonesian": "Air",
+    "english": "Water",
+    "category": "food",
+    "frequency": 1,
+    "notes": "Toya (alus)"
+  },
+  {
+    "id": 68,
+    "bali": "Kopi",
+    "indonesian": "Kopi",
+    "english": "Coffee",
+    "category": "food",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 69,
+    "bali": "Lawar",
+    "indonesian": "Lawar (makanan tradisional)",
+    "english": "Lawar (traditional mixed dish)",
+    "category": "food",
+    "frequency": 2,
+    "notes": "Traditional Balinese ceremonial dish"
+  },
+  {
+    "id": 70,
+    "bali": "Sate",
+    "indonesian": "Sate",
+    "english": "Satay",
+    "category": "food",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 71,
+    "bali": "Buah / Woh",
+    "indonesian": "Buah",
+    "english": "Fruit",
+    "category": "food",
+    "frequency": 1,
+    "notes": "Woh (alus)"
+  },
+  {
+    "id": 72,
+    "bali": "Uyah",
+    "indonesian": "Garam",
+    "english": "Salt",
+    "category": "food",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 73,
+    "bali": "Gula / Manis",
+    "indonesian": "Gula",
+    "english": "Sugar",
+    "category": "food",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 74,
+    "bali": "Luung / Becik",
+    "indonesian": "Bagus / Baik",
+    "english": "Good",
+    "category": "adjectives",
+    "frequency": 1,
+    "notes": "Becik (alus)"
+  },
+  {
+    "id": 75,
+    "bali": "Jele / Kaon",
+    "indonesian": "Jelek / Buruk",
+    "english": "Bad / Ugly",
+    "category": "adjectives",
+    "frequency": 1,
+    "notes": "Kaon (alus)"
+  },
+  {
+    "id": 76,
+    "bali": "Gede / Ageng",
+    "indonesian": "Besar",
+    "english": "Big / Large",
+    "category": "adjectives",
+    "frequency": 1,
+    "notes": "Ageng (alus)"
+  },
+  {
+    "id": 77,
+    "bali": "Cenik / Alit",
+    "indonesian": "Kecil",
+    "english": "Small / Little",
+    "category": "adjectives",
+    "frequency": 1,
+    "notes": "Alit (alus)"
+  },
+  {
+    "id": 78,
+    "bali": "Panes / Anget",
+    "indonesian": "Panas",
+    "english": "Hot",
+    "category": "adjectives",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 79,
+    "bali": "Dingin / Tis",
+    "indonesian": "Dingin",
+    "english": "Cold",
+    "category": "adjectives",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 80,
+    "bali": "Jegeg / Ayu",
+    "indonesian": "Cantik",
+    "english": "Beautiful",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 81,
+    "bali": "Bagus",
+    "indonesian": "Tampan / Ganteng",
+    "english": "Handsome",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 82,
+    "bali": "Anyar / Wawu",
+    "indonesian": "Baru",
+    "english": "New",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 83,
+    "bali": "Tua / Lingsir",
+    "indonesian": "Tua",
+    "english": "Old (age)",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": "Lingsir (alus)"
+  },
+  {
+    "id": 84,
+    "bali": "Bajang / Teruna",
+    "indonesian": "Muda",
+    "english": "Young",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 85,
+    "bali": "Dawa / Panjang",
+    "indonesian": "Panjang",
+    "english": "Long",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 86,
+    "bali": "Bek / Betek",
+    "indonesian": "Kenyang",
+    "english": "Full (stomach)",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 87,
+    "bali": "Layah / Seduk",
+    "indonesian": "Lapar",
+    "english": "Hungry",
+    "category": "adjectives",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 88,
+    "bali": "Bedak / Arsa nginum",
+    "indonesian": "Haus",
+    "english": "Thirsty",
+    "category": "adjectives",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 89,
+    "bali": "Kaja",
+    "indonesian": "Utara / Ke arah gunung",
+    "english": "North / Toward the mountain",
+    "category": "directions",
+    "frequency": 1,
+    "notes": "Unique Balinese directional system based on mountain-sea axis"
+  },
+  {
+    "id": 90,
+    "bali": "Kelod",
+    "indonesian": "Selatan / Ke arah laut",
+    "english": "South / Toward the sea",
+    "category": "directions",
+    "frequency": 1,
+    "notes": "Opposite of Kaja"
+  },
+  {
+    "id": 91,
+    "bali": "Kangin",
+    "indonesian": "Timur",
+    "english": "East",
+    "category": "directions",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 92,
+    "bali": "Kauh",
+    "indonesian": "Barat",
+    "english": "West",
+    "category": "directions",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 93,
+    "bali": "Pasar",
+    "indonesian": "Pasar",
+    "english": "Market",
+    "category": "places",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 94,
+    "bali": "Pura",
+    "indonesian": "Pura / Kuil",
+    "english": "Temple",
+    "category": "places",
+    "frequency": 1,
+    "notes": "Balinese Hindu temple"
+  },
+  {
+    "id": 95,
+    "bali": "Umah / Jero",
+    "indonesian": "Rumah",
+    "english": "House / Home",
+    "category": "places",
+    "frequency": 1,
+    "notes": "Jero (alus) also means 'compound'"
+  },
+  {
+    "id": 96,
+    "bali": "Segara / Pasih",
+    "indonesian": "Laut",
+    "english": "Sea / Ocean",
+    "category": "nature",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 97,
+    "bali": "Gunung",
+    "indonesian": "Gunung",
+    "english": "Mountain",
+    "category": "nature",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 98,
+    "bali": "Tegal / Carik",
+    "indonesian": "Sawah / Ladang",
+    "english": "Rice field / Farm",
+    "category": "places",
+    "frequency": 2,
+    "notes": "Carik = rice paddy"
+  },
+  {
+    "id": 99,
+    "bali": "Tukad / Kali",
+    "indonesian": "Sungai",
+    "english": "River",
+    "category": "nature",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 100,
+    "bali": "Jani / Mangkin",
+    "indonesian": "Sekarang",
+    "english": "Now",
+    "category": "time",
+    "frequency": 1,
+    "notes": "Mangkin (alus)"
+  },
+  {
+    "id": 101,
+    "bali": "Ibi",
+    "indonesian": "Kemarin",
+    "english": "Yesterday",
+    "category": "time",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 102,
+    "bali": "Mani / Benjang",
+    "indonesian": "Besok",
+    "english": "Tomorrow",
+    "category": "time",
+    "frequency": 1,
+    "notes": "Benjang (alus)"
+  },
+  {
+    "id": 103,
+    "bali": "Semeng",
+    "indonesian": "Pagi",
+    "english": "Morning",
+    "category": "time",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 104,
+    "bali": "Tengai / Tengai tepet",
+    "indonesian": "Siang",
+    "english": "Noon / Midday",
+    "category": "time",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 105,
+    "bali": "Sanja",
+    "indonesian": "Sore",
+    "english": "Afternoon / Evening",
+    "category": "time",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 106,
+    "bali": "Peteng / Wengi",
+    "indonesian": "Malam",
+    "english": "Night",
+    "category": "time",
+    "frequency": 1,
+    "notes": "Wengi (alus)"
+  },
+  {
+    "id": 107,
+    "bali": "Suba / Sampun",
+    "indonesian": "Sudah",
+    "english": "Already",
+    "category": "time",
+    "frequency": 1,
+    "notes": "Sampun (alus)"
+  },
+  {
+    "id": 108,
+    "bali": "Durung / Tonden",
+    "indonesian": "Belum",
+    "english": "Not yet",
+    "category": "time",
+    "frequency": 1,
+    "notes": "Durung (alus)"
+  },
+  {
+    "id": 109,
+    "bali": "Cicing / Asu",
+    "indonesian": "Anjing",
+    "english": "Dog",
+    "category": "nature",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 110,
+    "bali": "Meong / Kucing",
+    "indonesian": "Kucing",
+    "english": "Cat",
+    "category": "nature",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 111,
+    "bali": "Siap / Ayam",
+    "indonesian": "Ayam",
+    "english": "Chicken",
+    "category": "nature",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 112,
+    "bali": "Sampi / Lembu",
+    "indonesian": "Sapi",
+    "english": "Cow",
+    "category": "nature",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 113,
+    "bali": "Celeng / Bawi",
+    "indonesian": "Babi",
+    "english": "Pig",
+    "category": "nature",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 114,
+    "bali": "Punyan",
+    "indonesian": "Pohon",
+    "english": "Tree",
+    "category": "nature",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 115,
+    "bali": "Bunga / Sekar",
+    "indonesian": "Bunga",
+    "english": "Flower",
+    "category": "nature",
+    "frequency": 2,
+    "notes": "Sekar (alus)"
+  },
+  {
+    "id": 116,
+    "bali": "Langit / Akasa",
+    "indonesian": "Langit",
+    "english": "Sky",
+    "category": "nature",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 117,
+    "bali": "Tanah / Pertiwi",
+    "indonesian": "Tanah / Bumi",
+    "english": "Earth / Land",
+    "category": "nature",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 118,
+    "bali": "Barak / Barak",
+    "indonesian": "Merah",
+    "english": "Red",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 119,
+    "bali": "Putih / Petak",
+    "indonesian": "Putih",
+    "english": "White",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 120,
+    "bali": "Selem / Ireng",
+    "indonesian": "Hitam",
+    "english": "Black",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 121,
+    "bali": "Gadang",
+    "indonesian": "Hijau",
+    "english": "Green",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 122,
+    "bali": "Kuning",
+    "indonesian": "Kuning",
+    "english": "Yellow",
+    "category": "adjectives",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 123,
+    "bali": "Sirah / Prabu",
+    "indonesian": "Kepala",
+    "english": "Head",
+    "category": "body",
+    "frequency": 2,
+    "notes": "Prabu (alus)"
+  },
+  {
+    "id": 124,
+    "bali": "Mata / Panyingakan",
+    "indonesian": "Mata",
+    "english": "Eye",
+    "category": "body",
+    "frequency": 2,
+    "notes": "Panyingakan (alus)"
+  },
+  {
+    "id": 125,
+    "bali": "Cunguh / Irung",
+    "indonesian": "Hidung",
+    "english": "Nose",
+    "category": "body",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 126,
+    "bali": "Bibih / Lambe",
+    "indonesian": "Mulut / Bibir",
+    "english": "Mouth / Lips",
+    "category": "body",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 127,
+    "bali": "Lima / Tangan",
+    "indonesian": "Tangan",
+    "english": "Hand / Arm",
+    "category": "body",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 128,
+    "bali": "Batis / Cokor",
+    "indonesian": "Kaki",
+    "english": "Foot / Leg",
+    "category": "body",
+    "frequency": 2,
+    "notes": "Cokor (alus)"
+  },
+  {
+    "id": 129,
+    "bali": "Basang / Weteng",
+    "indonesian": "Perut",
+    "english": "Stomach",
+    "category": "body",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 130,
+    "bali": "Seger / Kenak",
+    "indonesian": "Sehat",
+    "english": "Healthy",
+    "category": "body",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 131,
+    "bali": "Sakit / Gelem",
+    "indonesian": "Sakit",
+    "english": "Sick / Ill",
+    "category": "body",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 132,
+    "bali": "Numbas / Meli",
+    "indonesian": "Belanja / Membeli",
+    "english": "To shop / To buy",
+    "category": "daily",
+    "frequency": 1,
+    "notes": "Numbas (alus)"
+  },
+  {
+    "id": 133,
+    "bali": "Masak / Ngae ajengan",
+    "indonesian": "Memasak",
+    "english": "To cook",
+    "category": "daily",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 134,
+    "bali": "Mesiram / Masugi",
+    "indonesian": "Mandi",
+    "english": "To bathe / To shower",
+    "category": "daily",
+    "frequency": 1,
+    "notes": "Masugi (alus)"
+  },
+  {
+    "id": 135,
+    "bali": "Mabersih / Nyampat",
+    "indonesian": "Membersihkan / Menyapu",
+    "english": "To clean / To sweep",
+    "category": "daily",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 136,
+    "bali": "Ngantosang / Ngatos",
+    "indonesian": "Menunggu",
+    "english": "To wait",
+    "category": "daily",
+    "frequency": 2,
+    "notes": ""
+  },
+  {
+    "id": 137,
+    "bali": "Mabakti / Sembahyang",
+    "indonesian": "Sembahyang / Berdoa",
+    "english": "To pray / To worship",
+    "category": "daily",
+    "frequency": 1,
+    "notes": "Important in Balinese daily life"
+  },
+  {
+    "id": 138,
+    "bali": "Canang sari",
+    "indonesian": "Sesajen kecil",
+    "english": "Small offering (daily offering)",
+    "category": "culture",
+    "frequency": 1,
+    "notes": "Essential daily offering in Balinese Hindu practice"
+  },
+  {
+    "id": 139,
+    "bali": "Banten",
+    "indonesian": "Sesajen / Persembahan",
+    "english": "Offering / Ritual offering",
+    "category": "culture",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 140,
+    "bali": "Odalan",
+    "indonesian": "Upacara ulang tahun pura",
+    "english": "Temple anniversary ceremony",
+    "category": "culture",
+    "frequency": 2,
+    "notes": "Important recurring ceremony"
+  },
+  {
+    "id": 141,
+    "bali": "Galungan",
+    "indonesian": "Hari raya Galungan",
+    "english": "Galungan (holy day of victory)",
+    "category": "culture",
+    "frequency": 2,
+    "notes": "Major Balinese Hindu holiday"
+  },
+  {
+    "id": 142,
+    "bali": "Kuningan",
+    "indonesian": "Hari raya Kuningan",
+    "english": "Kuningan (day of reflection)",
+    "category": "culture",
+    "frequency": 2,
+    "notes": "10 days after Galungan"
+  },
+  {
+    "id": 143,
+    "bali": "Nyepi",
+    "indonesian": "Hari Nyepi / Hari raya Saka",
+    "english": "Day of Silence (Balinese New Year)",
+    "category": "culture",
+    "frequency": 1,
+    "notes": "Unique to Bali - a day of silence and self-reflection"
+  },
+  {
+    "id": 144,
+    "bali": "Banjar",
+    "indonesian": "Desa adat / Organisasi masyarakat",
+    "english": "Traditional community organization",
+    "category": "culture",
+    "frequency": 2,
+    "notes": "Social organization unit in Balinese villages"
+  },
+  {
+    "id": 145,
+    "bali": "Subak",
+    "indonesian": "Organisasi irigasi sawah",
+    "english": "Traditional irrigation cooperative",
+    "category": "culture",
+    "frequency": 2,
+    "notes": "UNESCO-recognized water management system"
+  },
+  {
+    "id": 146,
+    "bali": "Ngiring / Durusang",
+    "indonesian": "Silakan / Mari",
+    "english": "Please / Go ahead",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": "Alus (polite)"
+  },
+  {
+    "id": 147,
+    "bali": "Dados",
+    "indonesian": "Boleh",
+    "english": "May / Can / Allowed",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 148,
+    "bali": "Tulong / Tulungin",
+    "indonesian": "Tolong",
+    "english": "Help / Please help",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 149,
+    "bali": "Akuda / Akudang",
+    "indonesian": "Berapa",
+    "english": "How many / How much",
+    "category": "essentials",
+    "frequency": 1,
+    "notes": ""
+  },
+  {
+    "id": 150,
+    "bali": "Melali",
+    "indonesian": "Jalan-jalan / Bermain",
+    "english": "To go out / To play / To hang out",
+    "category": "daily",
+    "frequency": 1,
+    "notes": "Very common casual word"
+  }
+]

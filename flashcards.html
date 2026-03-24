@@ -1,0 +1,988 @@
+---
+layout: default
+title: Bali Flashcards
+permalink: /flashcards/
+---
+
+<style>
+  .flashcard-app {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  .flashcard-app p {
+    margin: 0;
+  }
+
+  .app-description {
+    text-align: center;
+    color: #555;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    line-height: 1.5;
+  }
+
+  .app-description a {
+    color: #2a7ae2;
+  }
+
+  /* Controls */
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .controls select {
+    flex: 1;
+    min-width: 140px;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    background: #fff;
+    color: #333;
+    cursor: pointer;
+  }
+
+  .controls select:focus {
+    outline: none;
+    border-color: #2a7ae2;
+    box-shadow: 0 0 0 2px rgba(42, 122, 226, 0.2);
+  }
+
+  /* Progress bar */
+  .progress-section {
+    margin-bottom: 1rem;
+  }
+
+  .progress-bar-container {
+    background: #e9ecef;
+    border-radius: 10px;
+    height: 8px;
+    overflow: hidden;
+  }
+
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #28a745, #20c997);
+    border-radius: 10px;
+    transition: width 0.3s ease;
+  }
+
+  .progress-text {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 0.3rem;
+  }
+
+  /* Flashcard */
+  .card-container {
+    perspective: 1000px;
+    margin-bottom: 1rem;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .card-inner {
+    position: relative;
+    width: 100%;
+    min-height: 220px;
+    transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    transform-style: preserve-3d;
+  }
+
+  .card-inner.flipped {
+    transform: rotateY(180deg);
+  }
+
+  .card-front,
+  .card-back {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    min-height: 220px;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  .card-front {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+  }
+
+  .card-back {
+    background: linear-gradient(135deg, #f093fb, #f5576c);
+    color: white;
+    transform: rotateY(180deg);
+  }
+
+  .card-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.8;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-word {
+    font-size: 1.6rem;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.3;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-secondary {
+    font-size: 1rem;
+    opacity: 0.9;
+    text-align: center;
+    margin-bottom: 0.5rem;
+  }
+
+  .card-notes {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    text-align: center;
+    font-style: italic;
+    margin-top: 0.3rem;
+  }
+
+  .card-hint {
+    font-size: 0.75rem;
+    opacity: 0.5;
+    margin-top: auto;
+    padding-top: 0.5rem;
+  }
+
+  /* Rating buttons */
+  .rating-buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .rating-buttons button {
+    flex: 1;
+    padding: 0.7rem 0.5rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.2s;
+    color: white;
+  }
+
+  .rating-buttons button:active {
+    transform: scale(0.97);
+  }
+
+  .btn-again {
+    background: #dc3545;
+  }
+
+  .btn-hard {
+    background: #fd7e14;
+  }
+
+  .btn-good {
+    background: #28a745;
+  }
+
+  .btn-easy {
+    background: #17a2b8;
+  }
+
+  .rating-buttons button:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+
+  /* Navigation */
+  .nav-buttons {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .nav-buttons button {
+    flex: 1;
+    padding: 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 0.85rem;
+    cursor: pointer;
+    transition: background 0.2s;
+    color: #333;
+  }
+
+  .nav-buttons button:hover {
+    background: #f0f0f0;
+  }
+
+  .nav-buttons button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+
+  /* Stats */
+  .stats-section {
+    background: #f8f9fa;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .stats-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.75rem;
+    color: #333;
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+  }
+
+  .stat-item {
+    text-align: center;
+    padding: 0.5rem;
+    background: white;
+    border-radius: 8px;
+  }
+
+  .stat-value {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #2a7ae2;
+  }
+
+  .stat-label {
+    font-size: 0.7rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  /* Keyboard shortcuts */
+  .shortcuts {
+    font-size: 0.75rem;
+    color: #999;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  .shortcuts kbd {
+    background: #eee;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    padding: 1px 5px;
+    font-family: monospace;
+    font-size: 0.75rem;
+  }
+
+  /* Reset button */
+  .reset-section {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .reset-btn {
+    background: none;
+    border: 1px solid #dc3545;
+    color: #dc3545;
+    padding: 0.4rem 1rem;
+    border-radius: 6px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .reset-btn:hover {
+    background: #dc3545;
+    color: white;
+  }
+
+  /* Empty state */
+  .empty-state {
+    text-align: center;
+    padding: 3rem 1rem;
+    color: #888;
+  }
+
+  .empty-state .emoji {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+  }
+
+  /* Study complete */
+  .complete-state {
+    text-align: center;
+    padding: 2rem 1rem;
+  }
+
+  .complete-state .emoji {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .complete-state h3 {
+    color: #28a745;
+    margin-bottom: 0.5rem;
+  }
+
+  .complete-state p {
+    color: #666;
+    margin-bottom: 1rem;
+  }
+
+  .complete-state button {
+    padding: 0.6rem 1.5rem;
+    background: #2a7ae2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+
+  .complete-state button:hover {
+    background: #1a6ad4;
+  }
+
+  /* Tab buttons */
+  .tab-buttons {
+    display: flex;
+    gap: 0;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  .tab-buttons button {
+    flex: 1;
+    padding: 0.5rem;
+    border: none;
+    background: #f8f9fa;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: #555;
+  }
+
+  .tab-buttons button.active {
+    background: #2a7ae2;
+    color: white;
+    font-weight: 600;
+  }
+
+  .tab-buttons button:not(:last-child) {
+    border-right: 1px solid #ddd;
+  }
+
+  @media (max-width: 480px) {
+    .card-word {
+      font-size: 1.3rem;
+    }
+
+    .controls select {
+      min-width: 100%;
+    }
+
+    .stats-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .shortcuts {
+      display: none;
+    }
+  }
+</style>
+
+<div class="flashcard-app" id="app">
+  <p class="app-description">
+    Learn Bahasa Bali with spaced repetition flashcards.
+    Trilingual: Bali &mdash; Indonesian &mdash; English.<br>
+    Based on <a href="https://dictionary.basabali.org/DictionaryIndex" target="_blank" rel="noopener">BASAbali Wiki Dictionary</a>.
+  </p>
+
+  <!-- Study mode tabs -->
+  <div class="tab-buttons" id="modeTabs">
+    <button class="active" data-mode="bali-indonesian">Bali → Indo</button>
+    <button data-mode="bali-english">Bali → Eng</button>
+    <button data-mode="indonesian-bali">Indo → Bali</button>
+    <button data-mode="english-bali">Eng → Bali</button>
+  </div>
+
+  <!-- Filters -->
+  <div class="controls">
+    <select id="categoryFilter" aria-label="Filter by category">
+      <option value="all">All Categories</option>
+    </select>
+    <select id="frequencyFilter" aria-label="Filter by difficulty">
+      <option value="all">All Levels</option>
+      <option value="1">⭐ Most Common</option>
+      <option value="2">⭐⭐ Common</option>
+    </select>
+  </div>
+
+  <!-- Progress -->
+  <div class="progress-section">
+    <div class="progress-bar-container">
+      <div class="progress-bar-fill" id="progressBar" style="width: 0%"></div>
+    </div>
+    <div class="progress-text">
+      <span id="progressText">0 / 0 cards</span>
+      <span id="masteryText">0% mastered</span>
+    </div>
+  </div>
+
+  <!-- Flashcard -->
+  <div id="cardArea">
+    <div class="card-container" id="cardContainer" role="button" tabindex="0" aria-label="Click or press Space to flip card">
+      <div class="card-inner" id="cardInner">
+        <div class="card-front" id="cardFront">
+          <div class="card-label" id="frontLabel">Bahasa Bali</div>
+          <div class="card-word" id="frontWord">Loading...</div>
+          <div class="card-notes" id="frontNotes"></div>
+          <div class="card-hint">Tap to flip</div>
+        </div>
+        <div class="card-back" id="cardBack">
+          <div class="card-label" id="backLabel">Bahasa Indonesia</div>
+          <div class="card-word" id="backWord"></div>
+          <div class="card-secondary" id="backSecondary"></div>
+          <div class="card-notes" id="backNotes"></div>
+          <div class="card-hint">Tap to flip back</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rating buttons -->
+    <div class="rating-buttons" id="ratingButtons">
+      <button class="btn-again" onclick="rateCard(0)" title="Show again soon">Again</button>
+      <button class="btn-hard" onclick="rateCard(1)" title="Took effort to recall">Hard</button>
+      <button class="btn-good" onclick="rateCard(2)" title="Recalled correctly">Good</button>
+      <button class="btn-easy" onclick="rateCard(3)" title="Very easy to recall">Easy</button>
+    </div>
+
+    <!-- Navigation -->
+    <div class="nav-buttons">
+      <button onclick="prevCard()" id="prevBtn" aria-label="Previous card">← Previous</button>
+      <button onclick="shuffleDeck()" aria-label="Shuffle cards">🔀 Shuffle</button>
+      <button onclick="nextCard()" id="nextBtn" aria-label="Next card">Next →</button>
+    </div>
+  </div>
+
+  <!-- Study complete state -->
+  <div class="complete-state" id="completeState" style="display:none;">
+    <div class="emoji">🎉</div>
+    <h3>Session Complete!</h3>
+    <p>You've reviewed all due cards. Come back later for more practice.</p>
+    <button onclick="resetSession()">Study Again</button>
+  </div>
+
+  <!-- Empty state -->
+  <div class="empty-state" id="emptyState" style="display:none;">
+    <div class="emoji">📚</div>
+    <p>No cards match your filters. Try changing category or level.</p>
+  </div>
+
+  <!-- Keyboard shortcuts (desktop) -->
+  <div class="shortcuts">
+    <kbd>Space</kbd> flip &nbsp;
+    <kbd>←</kbd><kbd>→</kbd> navigate &nbsp;
+    <kbd>1</kbd>-<kbd>4</kbd> rate
+  </div>
+
+  <!-- Stats -->
+  <div class="stats-section">
+    <div class="stats-title">📊 Your Progress</div>
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-value" id="statReviewed">0</div>
+        <div class="stat-label">Reviewed</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" id="statMastered">0</div>
+        <div class="stat-label">Mastered</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" id="statStreak">0</div>
+        <div class="stat-label">Best Streak</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-value" id="statDue">0</div>
+        <div class="stat-label">Due Today</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reset -->
+  <div class="reset-section">
+    <button class="reset-btn" onclick="resetProgress()">Reset All Progress</button>
+  </div>
+</div>
+
+<script>
+(function() {
+  "use strict";
+
+  // --- Dictionary Data (injected from Jekyll _data) ---
+  var ALL_CARDS = {{ site.data.flashcards | jsonify }};
+
+  // --- Category display names ---
+  var CATEGORY_NAMES = {
+    greetings: "Greetings & Phrases",
+    essentials: "Essential Words",
+    pronouns: "Pronouns",
+    numbers: "Numbers",
+    family: "Family",
+    verbs: "Common Verbs",
+    adjectives: "Adjectives & Colors",
+    food: "Food & Drink",
+    directions: "Directions",
+    places: "Places",
+    time: "Time",
+    nature: "Nature & Animals",
+    body: "Body & Health",
+    daily: "Daily Activities",
+    culture: "Culture & Traditions"
+  };
+
+  // --- State ---
+  var currentMode = "bali-indonesian";
+  var currentCategory = "all";
+  var currentFrequency = "all";
+  var deck = [];
+  var currentIndex = 0;
+  var isFlipped = false;
+  var currentStreak = 0;
+
+  // --- LocalStorage helpers ---
+  var STORAGE_KEY = "bali-flashcard-progress";
+
+  function loadProgress() {
+    try {
+      var data = localStorage.getItem(STORAGE_KEY);
+      return data ? JSON.parse(data) : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function saveProgress(progress) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+    } catch (e) {
+      // Storage full or unavailable
+    }
+  }
+
+  function getCardProgress(cardId) {
+    var progress = loadProgress();
+    return progress[cardId] || {
+      easeFactor: 2.5,
+      interval: 0,
+      repetitions: 0,
+      dueDate: 0,
+      lastRating: -1,
+      reviewCount: 0
+    };
+  }
+
+  function setCardProgress(cardId, data) {
+    var progress = loadProgress();
+    progress[cardId] = data;
+    saveProgress(progress);
+  }
+
+  // --- SM-2 Spaced Repetition Algorithm ---
+  function calculateSM2(cardProgress, rating) {
+    // rating: 0=Again, 1=Hard, 2=Good, 3=Easy
+    var quality = rating + 2; // Map to SM-2 scale (2-5)
+    var ef = cardProgress.easeFactor;
+    var interval = cardProgress.interval;
+    var reps = cardProgress.repetitions;
+
+    if (quality < 3) {
+      // Failed - reset
+      reps = 0;
+      interval = 0;
+    } else {
+      if (reps === 0) {
+        interval = 1;
+      } else if (reps === 1) {
+        interval = 3;
+      } else {
+        interval = Math.round(interval * ef);
+      }
+      reps += 1;
+    }
+
+    // Update ease factor
+    ef = ef + (0.1 - (5 - quality) * (0.08 + (5 - quality) * 0.02));
+    if (ef < 1.3) ef = 1.3;
+
+    var now = Date.now();
+    var dueDate = now + interval * 24 * 60 * 60 * 1000;
+
+    return {
+      easeFactor: ef,
+      interval: interval,
+      repetitions: reps,
+      dueDate: dueDate,
+      lastRating: rating,
+      reviewCount: (cardProgress.reviewCount || 0) + 1
+    };
+  }
+
+  // --- Populate category filter ---
+  function populateCategories() {
+    var select = document.getElementById("categoryFilter");
+    var categories = {};
+    ALL_CARDS.forEach(function(card) {
+      categories[card.category] = true;
+    });
+
+    Object.keys(categories).sort().forEach(function(cat) {
+      var option = document.createElement("option");
+      option.value = cat;
+      option.textContent = CATEGORY_NAMES[cat] || cat;
+      select.appendChild(option);
+    });
+  }
+
+  // --- Build deck based on filters ---
+  function buildDeck() {
+    deck = ALL_CARDS.filter(function(card) {
+      if (currentCategory !== "all" && card.category !== currentCategory) return false;
+      if (currentFrequency !== "all" && card.frequency !== parseInt(currentFrequency)) return false;
+      return true;
+    });
+
+    // Sort by due date (SRS priority) then by frequency
+    var now = Date.now();
+    deck.sort(function(a, b) {
+      var pa = getCardProgress(a.id);
+      var pb = getCardProgress(b.id);
+
+      // Unseen cards first
+      var aUnseen = pa.reviewCount === 0;
+      var bUnseen = pb.reviewCount === 0;
+      if (aUnseen && !bUnseen) return -1;
+      if (!aUnseen && bUnseen) return 1;
+
+      // Then by due date
+      var aDue = pa.dueDate <= now;
+      var bDue = pb.dueDate <= now;
+      if (aDue && !bDue) return -1;
+      if (!aDue && bDue) return 1;
+
+      // Then by frequency (more common first)
+      return a.frequency - b.frequency;
+    });
+
+    currentIndex = 0;
+    isFlipped = false;
+  }
+
+  // --- Get card display content based on study mode ---
+  function getCardDisplay(card) {
+    var front = {};
+    var back = {};
+
+    switch (currentMode) {
+      case "bali-indonesian":
+        front = { label: "Bahasa Bali", word: card.bali };
+        back = { label: "Bahasa Indonesia", word: card.indonesian, secondary: card.english };
+        break;
+      case "bali-english":
+        front = { label: "Bahasa Bali", word: card.bali };
+        back = { label: "English", word: card.english, secondary: card.indonesian };
+        break;
+      case "indonesian-bali":
+        front = { label: "Bahasa Indonesia", word: card.indonesian };
+        back = { label: "Bahasa Bali", word: card.bali, secondary: card.english };
+        break;
+      case "english-bali":
+        front = { label: "English", word: card.english };
+        back = { label: "Bahasa Bali", word: card.bali, secondary: card.indonesian };
+        break;
+    }
+
+    return { front: front, back: back, notes: card.notes };
+  }
+
+  // --- Render current card ---
+  function renderCard() {
+    var cardArea = document.getElementById("cardArea");
+    var emptyState = document.getElementById("emptyState");
+    var completeState = document.getElementById("completeState");
+
+    if (deck.length === 0) {
+      cardArea.style.display = "none";
+      completeState.style.display = "none";
+      emptyState.style.display = "block";
+      return;
+    }
+
+    cardArea.style.display = "block";
+    emptyState.style.display = "none";
+    completeState.style.display = "none";
+
+    var card = deck[currentIndex];
+    var display = getCardDisplay(card);
+
+    document.getElementById("frontLabel").textContent = display.front.label;
+    document.getElementById("frontWord").textContent = display.front.word;
+    document.getElementById("frontNotes").textContent = display.notes || "";
+
+    document.getElementById("backLabel").textContent = display.back.label;
+    document.getElementById("backWord").textContent = display.back.word;
+    document.getElementById("backSecondary").textContent = display.back.secondary || "";
+    document.getElementById("backNotes").textContent = display.notes || "";
+
+    // Reset flip state
+    isFlipped = false;
+    document.getElementById("cardInner").classList.remove("flipped");
+
+    // Update navigation buttons
+    document.getElementById("prevBtn").disabled = currentIndex === 0;
+    document.getElementById("nextBtn").disabled = currentIndex >= deck.length - 1;
+
+    updateProgress();
+  }
+
+  // --- Update progress display ---
+  function updateProgress() {
+    var progress = loadProgress();
+    var now = Date.now();
+    var reviewed = 0;
+    var mastered = 0;
+    var dueCount = 0;
+    var bestStreak = 0;
+
+    ALL_CARDS.forEach(function(card) {
+      var cp = progress[card.id];
+      if (cp && cp.reviewCount > 0) {
+        reviewed++;
+        if (cp.repetitions >= 3) mastered++;
+        if (cp.dueDate <= now) dueCount++;
+        if (cp.repetitions > bestStreak) bestStreak = cp.repetitions;
+      } else {
+        dueCount++; // Unseen cards are "due"
+      }
+    });
+
+    // Progress bar based on current deck
+    var deckReviewed = 0;
+    var deckMastered = 0;
+    deck.forEach(function(card) {
+      var cp = progress[card.id];
+      if (cp && cp.reviewCount > 0) {
+        deckReviewed++;
+        if (cp.repetitions >= 3) deckMastered++;
+      }
+    });
+
+    var pct = deck.length > 0 ? Math.round((deckMastered / deck.length) * 100) : 0;
+    document.getElementById("progressBar").style.width = pct + "%";
+    document.getElementById("progressText").textContent = (currentIndex + 1) + " / " + deck.length + " cards";
+    document.getElementById("masteryText").textContent = pct + "% mastered";
+
+    document.getElementById("statReviewed").textContent = reviewed;
+    document.getElementById("statMastered").textContent = mastered;
+    document.getElementById("statStreak").textContent = bestStreak;
+    document.getElementById("statDue").textContent = dueCount;
+  }
+
+  // --- Flip card ---
+  function flipCard() {
+    isFlipped = !isFlipped;
+    document.getElementById("cardInner").classList.toggle("flipped");
+  }
+
+  // --- Rate card (SRS) ---
+  window.rateCard = function(rating) {
+    if (deck.length === 0) return;
+
+    var card = deck[currentIndex];
+    var cp = getCardProgress(card.id);
+    var updated = calculateSM2(cp, rating);
+    setCardProgress(card.id, updated);
+
+    if (rating >= 2) {
+      currentStreak++;
+    } else {
+      currentStreak = 0;
+    }
+
+    // Move to next card or show completion
+    if (currentIndex < deck.length - 1) {
+      currentIndex++;
+      renderCard();
+    } else {
+      // Reached end of deck
+      document.getElementById("cardArea").style.display = "none";
+      document.getElementById("completeState").style.display = "block";
+      updateProgress();
+    }
+  };
+
+  // --- Navigation ---
+  window.prevCard = function() {
+    if (currentIndex > 0) {
+      currentIndex--;
+      renderCard();
+    }
+  };
+
+  window.nextCard = function() {
+    if (currentIndex < deck.length - 1) {
+      currentIndex++;
+      renderCard();
+    }
+  };
+
+  window.shuffleDeck = function() {
+    // Fisher-Yates shuffle
+    for (var i = deck.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var temp = deck[i];
+      deck[i] = deck[j];
+      deck[j] = temp;
+    }
+    currentIndex = 0;
+    renderCard();
+  };
+
+  window.resetSession = function() {
+    buildDeck();
+    renderCard();
+  };
+
+  window.resetProgress = function() {
+    if (confirm("Reset all learning progress? This cannot be undone.")) {
+      localStorage.removeItem(STORAGE_KEY);
+      currentStreak = 0;
+      buildDeck();
+      renderCard();
+    }
+  };
+
+  // --- Event listeners ---
+
+  // Card flip
+  document.getElementById("cardContainer").addEventListener("click", flipCard);
+  document.getElementById("cardContainer").addEventListener("keydown", function(e) {
+    if (e.key === "Enter" || e.key === " ") {
+      e.preventDefault();
+      flipCard();
+    }
+  });
+
+  // Mode tabs
+  document.getElementById("modeTabs").addEventListener("click", function(e) {
+    var btn = e.target.closest("button");
+    if (!btn) return;
+    var mode = btn.getAttribute("data-mode");
+    if (!mode) return;
+
+    currentMode = mode;
+    document.querySelectorAll("#modeTabs button").forEach(function(b) {
+      b.classList.remove("active");
+    });
+    btn.classList.add("active");
+    renderCard();
+  });
+
+  // Category filter
+  document.getElementById("categoryFilter").addEventListener("change", function() {
+    currentCategory = this.value;
+    buildDeck();
+    renderCard();
+  });
+
+  // Frequency filter
+  document.getElementById("frequencyFilter").addEventListener("change", function() {
+    currentFrequency = this.value;
+    buildDeck();
+    renderCard();
+  });
+
+  // Keyboard shortcuts
+  document.addEventListener("keydown", function(e) {
+    // Don't trigger shortcuts when typing in inputs
+    if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT" || e.target.tagName === "TEXTAREA") return;
+
+    switch (e.key) {
+      case " ":
+        e.preventDefault();
+        flipCard();
+        break;
+      case "ArrowLeft":
+        prevCard();
+        break;
+      case "ArrowRight":
+        nextCard();
+        break;
+      case "1":
+        rateCard(0);
+        break;
+      case "2":
+        rateCard(1);
+        break;
+      case "3":
+        rateCard(2);
+        break;
+      case "4":
+        rateCard(3);
+        break;
+    }
+  });
+
+  // Touch swipe support
+  var touchStartX = 0;
+  var touchEndX = 0;
+  var cardContainer = document.getElementById("cardContainer");
+
+  cardContainer.addEventListener("touchstart", function(e) {
+    touchStartX = e.changedTouches[0].screenX;
+  }, { passive: true });
+
+  cardContainer.addEventListener("touchend", function(e) {
+    touchEndX = e.changedTouches[0].screenX;
+    var diff = touchStartX - touchEndX;
+    if (Math.abs(diff) > 50) {
+      if (diff > 0) {
+        nextCard(); // Swipe left = next
+      } else {
+        prevCard(); // Swipe right = prev
+      }
+    }
+  }, { passive: true });
+
+  // --- Initialize ---
+  populateCategories();
+  buildDeck();
+  renderCard();
+})();
+</script>
